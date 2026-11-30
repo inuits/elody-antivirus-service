@@ -53,4 +53,4 @@ class Scanner(metaclass=Singleton):
         self.__signal_file_scanned(mediafile, scan.version(), scan_result, ticket)
 
     def update(self):
-        subprocess.run(["/usr/bin/freshclam"])
+        subprocess.run(["/usr/bin/freshclam", "--datadir=/tmp"])
