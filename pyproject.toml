@@ -7,7 +7,7 @@ requires-python = ">=3.14"
 dependencies = [
   "amqpstorm==2.11.1",
   "amqpstorm-flask==0.6.1",
-  "apscheduler==3.11.3",
+  "apscheduler==3.11.4",
   "blinker==1.9.0",
   "certifi==2026.10.23",
   "charset-normalizer==3.5.0",
